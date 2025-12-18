@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The session takes place entirely within the game's main menu and inventory screens, with no active combat gameplay. The player navigates the Vault to customize their character's appearance, performing emotes and equipping specific clothing items like the 'After-hours' shirt. Finally, the player utilizes the Preset feature to instantly switch to a completely different red-themed outfit before returning to the lobby.",
+    "attributes": {
+      "session_game_mode": "Social Hub",
+      "map_area_type": "Social Hub",
+      "player_inferred_skill_level": "Unknown",
+      "weapon_type_used": "Assault Rifle",
+      "aggressive_playstyle_observed": false,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": false,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": true,
+      "match_result": "Not Applicable",
+      "eliminations_count": 0,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": true,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:03",
+        "event_type": "Menu Interaction",
+        "description": "Player opens the Vault menu from the main lobby."
+      },
+      {
+        "timestamp": "00:05",
+        "event_type": "Emote",
+        "description": "Player triggers a dance emote with holographic effects inside the Fashion tab."
+      },
+      {
+        "timestamp": "00:15",
+        "event_type": "Customization",
+        "description": "Player changes character's top to a white shirt with a tie."
+      },
+      {
+        "timestamp": "00:26",
+        "event_type": "Customization",
+        "description": "Player selects Preset 3, changing the entire outfit to a red flannel and bandana style."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "7lfhtkdhgxoatq.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 39.42
+  }
+}

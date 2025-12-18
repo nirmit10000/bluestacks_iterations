@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The player begins by adjusting HUD layouts in the settings menu before transitioning to a Clash Squad match played on an emulator. Demonstrating aggressive play and high accuracy, the player secures multiple eliminations using an AN94 and a Desert Eagle. The session highlights expert aiming mechanics with successful headshots and proactive engagement.",
+    "attributes": {
+      "session_game_mode": "Clash Squad",
+      "map_area_type": "Combat Zone",
+      "player_inferred_skill_level": "Expert",
+      "weapon_type_used": "Assault Rifle",
+      "aggressive_playstyle_observed": true,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": true,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": false,
+      "match_result": "Incomplete",
+      "eliminations_count": 3,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 1,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": false,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:00",
+        "event_type": "Settings Interaction",
+        "description": "Player accesses the Custom HUD menu to select a control layout."
+      },
+      {
+        "timestamp": "00:11",
+        "event_type": "Kill",
+        "description": "Player knocks down enemy 'BornBeast..!' with the AN94."
+      },
+      {
+        "timestamp": "00:17",
+        "event_type": "Kill",
+        "description": "Player confirms the elimination with a headshot, achieving a Double Kill."
+      },
+      {
+        "timestamp": "00:22",
+        "event_type": "Kill",
+        "description": "Player secures a final elimination using the Desert Eagle with a headshot."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "5ap2epx9kdjx1g.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 55.75
+  }
+}

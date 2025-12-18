@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The player enters the Training Grounds' social or target practice area equipped with a shotgun. They execute a single jump-shot maneuver to test weapon mechanics against a wall target. The session concludes with the player exploring the room layout without engaging in further combat or social interactions.",
+    "attributes": {
+      "session_game_mode": "Training Mode",
+      "map_area_type": "Training Room",
+      "player_inferred_skill_level": "Intermediate",
+      "weapon_type_used": "Shotgun",
+      "aggressive_playstyle_observed": false,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": false,
+      "exploration_behavior_observed": true,
+      "social_interaction_observed": false,
+      "match_result": "Not Applicable",
+      "eliminations_count": 0,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": false,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:04",
+        "event_type": "Weapon Test",
+        "description": "Player performs a jump-shot with a shotgun against the wall."
+      },
+      {
+        "timestamp": "00:07",
+        "event_type": "Movement",
+        "description": "Player sprints through the room, passing a vending machine icon without interacting."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "8zpr6zukq5a8xr.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 27.8
+  }
+}

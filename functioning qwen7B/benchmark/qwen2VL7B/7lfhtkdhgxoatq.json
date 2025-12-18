@@ -1,0 +1,26 @@
+{
+  "gameplay_summary": "The player spent time in the Free Fire Max lobby, interacting with the UI, possibly selecting a character or outfit. They were wearing a white shirt with a tie and standing in the lobby with fireworks in the background.",
+  "attributes": {
+    "session_game_mode": "Unknown",
+    "map_area_type": "Unknown",
+    "player_inferred_skill_level": "Unknown",
+    "weapon_type_used": "Unknown",
+    "aggressive_playstyle_observed": "False",
+    "team_coordination_observed": "False",
+    "objective_pursuit_observed": "False",
+    "exploration_behavior_observed": "False",
+    "social_interaction_observed": "False",
+    "match_result": "Not Applicable",
+    "eliminations_count": 0,
+    "player_deaths_count": 0,
+    "rounds_lost_prior": 0,
+    "unfair_gameplay_attributed_to_hacker": "False",
+    "repeated_failures_observed": "False",
+    "monetization_elements_present_lobby": "False",
+    "player_idle_in_lobby": "False",
+    "shop_opened_observed": "False",
+    "purchase_event_observed": "False",
+    "session_ended_cleanly": "True"
+  },
+  "major_events": []
+}

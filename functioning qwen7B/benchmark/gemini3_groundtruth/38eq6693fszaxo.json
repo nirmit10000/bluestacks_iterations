@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The player is utilizing the Training Mode's target range to test the damage mechanics of an Assault Rifle on a static dummy. They fire continuous bursts while monitoring the real-time damage statistics overlay to gauge DPS and headshot values. The session is purely for practice and weapon familiarity, with no combat engagements or movement mechanics displayed.",
+    "attributes": {
+      "session_game_mode": "Training Mode",
+      "map_area_type": "Training Room",
+      "player_inferred_skill_level": "Intermediate",
+      "weapon_type_used": "Assault Rifle",
+      "aggressive_playstyle_observed": false,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": false,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": false,
+      "match_result": "Not Applicable",
+      "eliminations_count": 0,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": false,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:04",
+        "event_type": "Engagement",
+        "description": "Player begins firing at the test dummy to generate damage statistics."
+      },
+      {
+        "timestamp": "00:09",
+        "event_type": "Reload",
+        "description": "Weapon magazine emptied; player reloads the Assault Rifle."
+      },
+      {
+        "timestamp": "00:20",
+        "event_type": "Reload",
+        "description": "Second reload cycle after sustaining fire on the target."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "38eq6693fszaxo.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 36.58
+  }
+}

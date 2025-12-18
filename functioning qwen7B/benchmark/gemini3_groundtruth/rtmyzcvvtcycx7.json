@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The video displays a static view of the user's profile interface in the main menu, highlighting high-level statistics including Level 71 and Heroic rank emblems. The player character is showcased holding a weapon with special visual effects, indicating premium cosmetic items. No active gameplay, combat mechanics, or movement occurs during this session.",
+    "attributes": {
+      "session_game_mode": "Social Hub",
+      "map_area_type": "Social Hub",
+      "player_inferred_skill_level": "Expert",
+      "weapon_type_used": "Other",
+      "aggressive_playstyle_observed": false,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": false,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": false,
+      "match_result": "Not Applicable",
+      "eliminations_count": 0,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": true,
+      "player_idle_in_lobby": true,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:00",
+        "event_type": "UI Inspection",
+        "description": "Profile overview displayed for player 'EMRAN', showing 22,697 likes and Heroic rank emblems."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "rtmyzcvvtcycx7.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 71.41
+  }
+}

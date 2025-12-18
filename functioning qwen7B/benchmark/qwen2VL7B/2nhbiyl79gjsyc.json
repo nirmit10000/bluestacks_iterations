@@ -1,0 +1,62 @@
+{
+  "gameplay_summary": "The player spent the entire session in the festive environment with fireworks, interacting with the shop and inventory options, and monitoring their characters' health and weapon stats. The 'START' button remained on the screen, suggesting the player can begin the game at any time.",
+  "attributes": {
+    "session_game_mode": "Battle Royale",
+    "map_area_type": "Combat Zone",
+    "player_inferred_skill_level": "Unknown",
+    "weapon_type_used": "Unknown",
+    "aggressive_playstyle_observed": "False",
+    "team_coordination_observed": "False",
+    "objective_pursuit_observed": "False",
+    "exploration_behavior_observed": "False",
+    "social_interaction_observed": "False",
+    "match_result": "Not Applicable",
+    "eliminations_count": 0,
+    "player_deaths_count": 0,
+    "rounds_lost_prior": 0,
+    "unfair_gameplay_attributed_to_hacker": "False",
+    "repeated_failures_observed": "False",
+    "monetization_elements_present_lobby": "False",
+    "player_idle_in_lobby": "True",
+    "shop_opened_observed": "True",
+    "purchase_event_observed": "False",
+    "session_ended_cleanly": "True"
+  },
+  "major_events": [
+    {
+      "timestamp": "00:00",
+      "event_type": "Shop Interaction",
+      "description": "The player interacted with the shop option."
+    },
+    {
+      "timestamp": "00:06",
+      "event_type": "Inventory Check",
+      "description": "The player checked their inventory."
+    },
+    {
+      "timestamp": "00:12",
+      "event_type": "Shop Interaction",
+      "description": "The player interacted with the shop option again."
+    },
+    {
+      "timestamp": "00:18",
+      "event_type": "Inventory Check",
+      "description": "The player checked their inventory again."
+    },
+    {
+      "timestamp": "00:24",
+      "event_type": "Shop Interaction",
+      "description": "The player interacted with the shop option once more."
+    },
+    {
+      "timestamp": "00:30",
+      "event_type": "Inventory Check",
+      "description": "The player checked their inventory for the third time."
+    },
+    {
+      "timestamp": "00:34",
+      "event_type": "Shop Interaction",
+      "description": "The player interacted with the shop option for the fourth time."
+    }
+  ]
+}

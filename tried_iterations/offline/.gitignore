@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data
+data/videos_raw/*.mp4
+data/frames/
+data/outputs/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,57 @@
+{
+  "gameplay_summary": "The player engaged in a Free Fire Battle Royale session, equipped with a rifle, shotgun, and pistol, and accessed the shop and inventory menus.",
+  "attributes": {
+    "session_game_mode": "Battle Royale",
+    "map_area_type": "Combat Zone",
+    "player_inferred_skill_level": "Intermediate",
+    "weapon_type_used": "Rifle, Shotgun, Pistol",
+    "aggressive_playstyle_observed": false,
+    "team_coordination_observed": false,
+    "objective_pursuit_observed": false,
+    "exploration_behavior_observed": false,
+    "social_interaction_observed": false,
+    "match_result": "Not Applicable",
+    "eliminations_count": 0,
+    "player_deaths_count": 0,
+    "rounds_lost_prior": 0,
+    "unfair_gameplay_attributed_to_hacker": false,
+    "repeated_failures_observed": false,
+    "monetization_elements_present_lobby": false,
+    "player_idle_in_lobby": false,
+    "shop_opened_observed": false,
+    "purchase_event_observed": false,
+    "session_ended_cleanly": true
+  },
+  "major_events": [
+    {
+      "timestamp": "00:00-00:06",
+      "event_type": "Game Start",
+      "description": "The game begins with a festive environment and fireworks in the background."
+    },
+    {
+      "timestamp": "00:06-00:12",
+      "event_type": "No significant interaction",
+      "description": "The fireworks continue, and the characters remain in the same team formation."
+    },
+    {
+      "timestamp": "00:12-00:18",
+      "event_type": "No significant interaction",
+      "description": "The fireworks continue, and the characters remain in the same team formation."
+    },
+    {
+      "timestamp": "00:18-00:24",
+      "event_type": "Weapon selection",
+      "description": "The player selects a rifle, shotgun, and pistol for their inventory."
+    },
+    {
+      "timestamp": "00:24-00:30",
+      "event_type": "Weapon selection",
+      "description": "The player selects a rifle, shotgun, and pistol for their inventory."
+    },
+    {
+      "timestamp": "00:30-00:34",
+      "event_type": "Weapon selection",
+      "description": "The player selects a rifle, shotgun, and pistol for their inventory."
+    }
+  ]
+}

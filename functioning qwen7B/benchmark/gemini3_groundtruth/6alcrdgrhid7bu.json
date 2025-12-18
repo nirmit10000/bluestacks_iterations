@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The player remains in the main lobby and triggers a specific emote animation. They subsequently open their player profile to review account statistics, level, and badges. The session concludes with the player navigating to the Wishlist tab to inspect saved items.",
+    "attributes": {
+      "session_game_mode": "Social Hub",
+      "map_area_type": "Social Hub",
+      "player_inferred_skill_level": "Expert",
+      "weapon_type_used": "Other",
+      "aggressive_playstyle_observed": false,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": false,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": true,
+      "match_result": "Not Applicable",
+      "eliminations_count": 0,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": true,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:02",
+        "event_type": "Emote Interaction",
+        "description": "Player selects and performs a money-throwing emote in the lobby."
+      },
+      {
+        "timestamp": "00:06",
+        "event_type": "Menu Navigation",
+        "description": "Player opens personal profile, revealing Level 75 and Heroic Rank status."
+      },
+      {
+        "timestamp": "00:10",
+        "event_type": "Menu Navigation",
+        "description": "Player accesses the Wishlist tab to view the 'Mephisto' item."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "6alcrdgrhid7bu.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 44.18
+  }
+}

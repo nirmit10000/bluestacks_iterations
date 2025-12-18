@@ -1,0 +1,42 @@
+{
+  "gameplay_summary": "The player engaged in a Free Fire Battle Royale session, moving between dark rooms and outdoor areas, interacting with the mini-map, and shooting enemies. The player achieved headshot kills and experienced slight health decreases.",
+  "attributes": {
+    "session_game_mode": "Battle Royale",
+    "map_area_type": "Combat Zone",
+    "player_inferred_skill_level": "Expert",
+    "weapon_type_used": "Assault Rifle",
+    "aggressive_playstyle_observed": true,
+    "team_coordination_observed": false,
+    "objective_pursuit_observed": true,
+    "exploration_behavior_observed": false,
+    "social_interaction_observed": false,
+    "match_result": "Win",
+    "eliminations_count": 3,
+    "player_deaths_count": 1,
+    "rounds_lost_prior": 0,
+    "unfair_gameplay_attributed_to_hacker": false,
+    "repeated_failures_observed": false,
+    "monetization_elements_present_lobby": false,
+    "player_idle_in_lobby": false,
+    "shop_opened_observed": false,
+    "purchase_event_observed": false,
+    "session_ended_cleanly": true
+  },
+  "major_events": [
+    {
+      "timestamp": "00:18",
+      "event_type": "Kill",
+      "description": "Headshot kill achieved"
+    },
+    {
+      "timestamp": "00:24",
+      "event_type": "Kill",
+      "description": "Headshot kill achieved"
+    },
+    {
+      "timestamp": "00:30",
+      "event_type": "Kill",
+      "description": "Headshot kill achieved"
+    }
+  ]
+}

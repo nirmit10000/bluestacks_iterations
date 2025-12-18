@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The user is viewing a replay of a Clash Squad match where their team is trailing 0-2. The player utilizes an XM8 Assault Rifle to secure a headshot elimination ('Segador de Cabezas') against an opponent near the container structures. The video concludes with the user interacting with the replay interface to pause and analyze the specific engagement.",
+    "attributes": {
+      "session_game_mode": "Clash Squad",
+      "map_area_type": "Combat Zone",
+      "player_inferred_skill_level": "Intermediate",
+      "weapon_type_used": "Assault Rifle",
+      "aggressive_playstyle_observed": true,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": true,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": false,
+      "match_result": "Not Applicable",
+      "eliminations_count": 1,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 2,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": false,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:00",
+        "event_type": "Kill",
+        "description": "Player eliminates an opponent, triggering the 'Segador de Cabezas' (Headhunter) accolade."
+      },
+      {
+        "timestamp": "00:06",
+        "event_type": "UI Interaction",
+        "description": "User interacts with the replay control bar, clicking the pause button to freeze the footage."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "birfghlhptle1y.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 17.49
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The video depicts the player in the Free Fire MAX main lobby, joined by a teammate and a pet, with the BR-Ranked mode selected. No actual gameplay or menu navigation occurs; the player remains idle while background fireworks animate. The session serves as a pre-match waiting period without transitioning into combat.",
+    "attributes": {
+      "session_game_mode": "Battle Royale",
+      "map_area_type": "Social Hub",
+      "player_inferred_skill_level": "Unknown",
+      "weapon_type_used": "Assault Rifle",
+      "aggressive_playstyle_observed": false,
+      "team_coordination_observed": false,
+      "objective_pursuit_observed": false,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": false,
+      "match_result": "Not Applicable",
+      "eliminations_count": 0,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": true,
+      "player_idle_in_lobby": true,
+      "shop_opened_observed": false,
+      "purchase_event_observed": false,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:00",
+        "event_type": "Lobby Idle",
+        "description": "Player stands in the main lobby with a teammate; BR-RANKED mode is selected."
+      },
+      {
+        "timestamp": "00:25",
+        "event_type": "Team Invite",
+        "description": "World chat ticker displays team invites, but the player does not interact."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "2nhbiyl79gjsyc.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 42.13
+  }
+}

@@ -1,0 +1,31 @@
+# ============================================
+# FIXED REQUIREMENTS - Compatible Versions
+# ============================================
+# This fixes the PyTorch 2.0.1 + NumPy 2.2.6 conflict
+
+# Core ML Framework (MUST upgrade from 2.0.1 to 2.1+)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Transformers & Dependencies (pin to compatible versions)
+transformers==4.57.3
+accelerate==1.12.0
+huggingface-hub>=0.24.0
+
+# Image & Video Processing
+opencv-python>=4.10.0.0
+Pillow>=10.0.0
+
+# NumPy - CRITICAL: Must be < 2.0 for PyTorch 2.0.x compatibility
+# OR must use PyTorch 2.1+ which supports NumPy 2.x
+numpy<2.0.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.1
+
+# Additional dependencies that transformers needs
+tokenizers>=0.22.0
+safetensors>=0.4.3
+pyyaml>=5.1
+regex>=2019.12.17

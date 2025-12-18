@@ -1,0 +1,50 @@
+{
+  "success": true,
+  "data": {
+    "gameplay_summary": "The player participates in a Clash Squad match, utilizing advanced movement mechanics like jump-shooting and Gloo Wall blocking to aggressively push the opposing team. Using an M1887 shotgun, the player secures critical eliminations, culminating in a double takedown to win the round and bring the score to 3-0. The session transitions to the next round's buy phase, where the player purchases perks and equipment.",
+    "attributes": {
+      "session_game_mode": "Clash Squad",
+      "map_area_type": "Combat Zone",
+      "player_inferred_skill_level": "Expert",
+      "weapon_type_used": "Shotgun",
+      "aggressive_playstyle_observed": true,
+      "team_coordination_observed": true,
+      "objective_pursuit_observed": true,
+      "exploration_behavior_observed": false,
+      "social_interaction_observed": false,
+      "match_result": "Win",
+      "eliminations_count": 2,
+      "player_deaths_count": 0,
+      "rounds_lost_prior": 0,
+      "unfair_gameplay_attributed_to_hacker": false,
+      "repeated_failures_observed": false,
+      "monetization_elements_present_lobby": false,
+      "player_idle_in_lobby": false,
+      "shop_opened_observed": true,
+      "purchase_event_observed": true,
+      "session_ended_cleanly": true
+    },
+    "major_events": [
+      {
+        "timestamp": "00:21",
+        "event_type": "Kill",
+        "description": "Player knocks down an enemy using the M1887 shotgun."
+      },
+      {
+        "timestamp": "01:21",
+        "event_type": "Kill",
+        "description": "Player secures the final kill with a headshot, achieving a Double Takedown and winning the round."
+      },
+      {
+        "timestamp": "01:31",
+        "event_type": "Shop Interaction",
+        "description": "Player opens the Clash Squad buy menu and purchases Med Kit Perk and EP."
+      }
+    ]
+  },
+  "metadata": {
+    "video": "dvrsbgarxwwieg.mp4",
+    "model": "gemini-3-pro-preview",
+    "time_seconds": 202.99
+  }
+}

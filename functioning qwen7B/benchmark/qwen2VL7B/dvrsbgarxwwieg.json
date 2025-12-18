@@ -1,0 +1,67 @@
+{
+  "gameplay_summary": "The player engaged in combat multiple times, shooting at an enemy behind a large inflatable object. The player's HP and EP remained at 200 throughout the session, and they interacted with the shop, possibly purchasing items. The objective was not achieved, and the player had 4200 coins.",
+  "attributes": {
+    "session_game_mode": "Battle Royale",
+    "map_area_type": "Combat Zone",
+    "player_inferred_skill_level": "Unknown",
+    "weapon_type_used": "Assault Rifle",
+    "aggressive_playstyle_observed": false,
+    "team_coordination_observed": false,
+    "objective_pursuit_observed": false,
+    "exploration_behavior_observed": false,
+    "social_interaction_observed": false,
+    "match_result": "Not Applicable",
+    "eliminations_count": 0,
+    "player_deaths_count": 0,
+    "rounds_lost_prior": 0,
+    "unfair_gameplay_attributed_to_hacker": false,
+    "repeated_failures_observed": false,
+    "monetization_elements_present_lobby": false,
+    "player_idle_in_lobby": false,
+    "shop_opened_observed": false,
+    "purchase_event_observed": false,
+    "session_ended_cleanly": true
+  },
+  "major_events": [
+    {
+      "timestamp": "01:00",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:06",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:12",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:18",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:24",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:30",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:36",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    },
+    {
+      "timestamp": "01:42",
+      "event_type": "Combat",
+      "description": "Engaged in combat, shooting at an enemy behind a large inflatable object. HP and EP remained at 200."
+    }
+  ]
+}

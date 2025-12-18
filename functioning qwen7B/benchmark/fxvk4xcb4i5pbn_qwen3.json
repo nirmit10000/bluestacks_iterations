@@ -1,0 +1,26 @@
+{
+  "gameplay_summary": "The player character performed a dance routine in the Free Fire Max game environment, remaining stationary throughout the session.",
+  "attributes": {
+    "session_game_mode": "Battle Royale",
+    "map_area_type": "Unknown",
+    "player_inferred_skill_level": "Unknown",
+    "weapon_type_used": "Unknown",
+    "aggressive_playstyle_observed": false,
+    "team_coordination_observed": false,
+    "objective_pursuit_observed": false,
+    "exploration_behavior_observed": false,
+    "social_interaction_observed": false,
+    "match_result": "Not Applicable",
+    "eliminations_count": 0,
+    "player_deaths_count": 0,
+    "rounds_lost_prior": 0,
+    "unfair_gameplay_attributed_to_hacker": false,
+    "repeated_failures_observed": false,
+    "monetization_elements_present_lobby": false,
+    "player_idle_in_lobby": false,
+    "shop_opened_observed": false,
+    "purchase_event_observed": false,
+    "session_ended_cleanly": true
+  },
+  "major_events": []
+}
